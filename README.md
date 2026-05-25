@@ -139,7 +139,7 @@ Add screenshots from your running app to the `screenshots/` folder using these f
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/ai-recruitment-system.git
+git clone https://github.com/atiqurrehman112/ai-recruitment-management-system
 cd ai-recruitment-system
 ```
 
